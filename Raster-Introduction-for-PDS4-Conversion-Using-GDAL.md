@@ -21,7 +21,7 @@ currently to get gdal 3.1 (needed for vector support), you may need run:
 Once GDAL is installed, you should be ready for testing, but let's also get a minimum PDS4 XML template (with some inline variables) that comes with GDAL. You can manually edit this minimum example ([pds4_template.xml](https://github.com/OSGeo/gdal/blob/master/gdal/data/pds4_template.xml)) or use your own PDS4 Template as created by other tools like [Generate](https://pds.jpl.nasa.gov/tools/about/generate/), [OLAF](https://olaf.psi.edu/), [PLAID](https://github.com/nasa-pds/PLAID), etc. Note: templates can be used from http/https addresses too.
 
 to download in your window type:
-> curl https://raw.githubusercontent.com/OSGeo/gdal/master/gdal/data/pds4_template.xml --output pds4_template.xml
+> curl https://raw.githubusercontent.com/OSGeo/gdal/master/data/pds4_template.xml --output pds4_template.xml
 
 to download an example image to convert, let's try the 4pdd LOLA DEM (the IMG is the raw pixel file and the LBL is the PDS3 ASCII label).
 > curl https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/cylindrical/img/ldem_4.img --output ldem_4.img
