@@ -82,9 +82,9 @@
         </Observing_System>
         <Target_Identification>
             <name>Moon</name>
-            <type>Planet</type>
+            <type>Satellite</type>
             <Internal_Reference>
-                <lidvid_reference>urn:nasa:pds:context:target:planet.moon::1.0</lidvid_reference>
+                <lidvid_reference>urn:nasa:pds:context:target:satellite.earth.moon::1.1</lidvid_reference>
                 <reference_type>data_to_target</reference_type>
             </Internal_Reference>
         </Target_Identification>
