@@ -19,9 +19,9 @@
 	  <cart:Map_Projection>
 		<cart:map_projection_name>Equirectangular</cart:map_projection_name>
 		<cart:Equirectangular>
+		  <cart:latitude_of_projection_origin unit="deg">0</cart:latitude_of_projection_origin>
 		  <cart:standard_parallel_1 unit="deg">20</cart:standard_parallel_1>
 		  <cart:longitude_of_central_meridian unit="deg">180</cart:longitude_of_central_meridian>
-		  <cart:latitude_of_projection_origin unit="deg">0</cart:latitude_of_projection_origin>
 		</cart:Equirectangular>
 	  </cart:Map_Projection>
 	  <cart:Planar_Coordinate_Information>
