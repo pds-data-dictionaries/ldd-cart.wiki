@@ -7,10 +7,10 @@
 </Local_Internal_Reference>
 <cart:Spatial_Domain>
   <cart:Bounding_Coordinates>
-	<cart:west_bounding_coordinate unit="deg">85.9150215422458672</cart:west_bounding_coordinate>
-	<cart:east_bounding_coordinate unit="deg">91.1156814884528217</cart:east_bounding_coordinate>
-	<cart:north_bounding_coordinate unit="deg">-34.846496762756253</cart:north_bounding_coordinate>
-	<cart:south_bounding_coordinate unit="deg">-44.2966729994362396</cart:south_bounding_coordinate>
+	<cart:west_bounding_coordinate unit="deg">85.9150215</cart:west_bounding_coordinate>
+	<cart:east_bounding_coordinate unit="deg">91.1156815</cart:east_bounding_coordinate>
+	<cart:north_bounding_coordinate unit="deg">-34.8464968</cart:north_bounding_coordinate>
+	<cart:south_bounding_coordinate unit="deg">-44.296673</cart:south_bounding_coordinate>
   </cart:Bounding_Coordinates>
 </cart:Spatial_Domain>
 <cart:Spatial_Reference_Information>
@@ -28,8 +28,8 @@
 		<cart:Coordinate_Representation>
 		  <cart:pixel_resolution_x unit="m/pixel">125</cart:pixel_resolution_x>
 		  <cart:pixel_resolution_y unit="m/pixel">125</cart:pixel_resolution_y>
-		  <cart:pixel_scale_x unit="pixel/deg">474.17105118181945</cart:pixel_scale_x>
-		  <cart:pixel_scale_y unit="pixel/deg">474.17105118181945</cart:pixel_scale_y>
+		  <cart:pixel_scale_x unit="pixel/deg">474.1710512</cart:pixel_scale_x>
+		  <cart:pixel_scale_y unit="pixel/deg">474.1710512</cart:pixel_scale_y>
 		</cart:Coordinate_Representation>
 	  </cart:Planar_Coordinate_Information>
 	  <cart:Geo_Transformation>
