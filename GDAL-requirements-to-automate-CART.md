@@ -1,7 +1,7 @@
 So what does GDAL need for a Cart label to be generated?
 
-1. data must be in a known map projection
-2. in a supported format (which has a map projection section)
+1. data must be in a known and typical cartographic map projection
+2. Input must be in a GDAL-supported format (which again has a map projection section)
 * ISIS2/3+ cube
 * VICAR
 * PDS3
