@@ -13,4 +13,5 @@ input.whatever.format
 output.xml
 
 -here the output pixels will be stored in a raw output.img file. You can also specify -co IMAGE_FORMAT=GEOTIFF for a "raw" GeoTIFF
+
 more: [https://gdal.org/drivers/raster/pds4.html](https://gdal.org/drivers/raster/pds4.html) 
