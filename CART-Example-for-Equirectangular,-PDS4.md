@@ -7,10 +7,10 @@
 </Local_Internal_Reference>
 <cart:Spatial_Domain>
   <cart:Bounding_Coordinates>
-	<cart:west_bounding_coordinate unit="deg">75.8079050438213358</cart:west_bounding_coordinate>
-	<cart:east_bounding_coordinate unit="deg">76.1736166611768368</cart:east_bounding_coordinate>
-	<cart:north_bounding_coordinate unit="deg">20.4232179301976089</cart:north_bounding_coordinate>
-	<cart:south_bounding_coordinate unit="deg">19.60712657606717</cart:south_bounding_coordinate>
+	<cart:west_bounding_coordinate unit="deg">75.807905</cart:west_bounding_coordinate>
+	<cart:east_bounding_coordinate unit="deg">76.173617</cart:east_bounding_coordinate>
+	<cart:north_bounding_coordinate unit="deg">20.423218</cart:north_bounding_coordinate>
+	<cart:south_bounding_coordinate unit="deg">19.6071266</cart:south_bounding_coordinate>
   </cart:Bounding_Coordinates>
 </cart:Spatial_Domain>
 <cart:Spatial_Reference_Information>
@@ -29,8 +29,8 @@
 		<cart:Coordinate_Representation>
 		  <cart:pixel_resolution_x unit="m/pixel">4</cart:pixel_resolution_x>
 		  <cart:pixel_resolution_y unit="m/pixel">4</cart:pixel_resolution_y>
-		  <cart:pixel_scale_x unit="pixel/deg">14808.3911670365142</cart:pixel_scale_x>
-		  <cart:pixel_scale_y unit="pixel/deg">14808.3911670365142</cart:pixel_scale_y>
+		  <cart:pixel_scale_x unit="pixel/deg">14808.391167</cart:pixel_scale_x>
+		  <cart:pixel_scale_y unit="pixel/deg">14808.391167</cart:pixel_scale_y>
 		</cart:Coordinate_Representation>
 	  </cart:Planar_Coordinate_Information>
 	  <cart:Geo_Transformation>
@@ -41,9 +41,9 @@
 	<cart:Geodetic_Model>
 	  <cart:latitude_type>Planetocentric</cart:latitude_type>
 	  <cart:spheroid_name>Mars</cart:spheroid_name>
-	  <cart:a_axis_radius unit="m">3393833.26099999994</cart:a_axis_radius>
-	  <cart:b_axis_radius unit="m">3393833.26099999994</cart:b_axis_radius>
-	  <cart:c_axis_radius unit="m">3393833.26099999994</cart:c_axis_radius>
+	  <cart:a_axis_radius unit="m">3393833.261</cart:a_axis_radius>
+	  <cart:b_axis_radius unit="m">3393833.261</cart:b_axis_radius>
+	  <cart:c_axis_radius unit="m">3393833.261</cart:c_axis_radius>
 	  <cart:longitude_direction>Positive East</cart:longitude_direction>
 	</cart:Geodetic_Model>
   </cart:Horizontal_Coordinate_System_Definition>
