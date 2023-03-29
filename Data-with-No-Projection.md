@@ -2,7 +2,7 @@ Map projections (PDS4 CART) can consist of a confusing set of parameters, but ul
 
 So given a **global** map of Pheobe in degrees, to test a PDS4 label try this:
 
-`> gdal_translate -of PDS4 -a_srs "+proj=longlat +R=106500 +no_defs" -a_ullr -180 90 180 -90  -co VAR_TARGET="Moon" -co UNIT="Albedo" pheobe_albedo_g.fits pheobe_albedo_g_cart.xml`
+> gdal_translate -of PDS4 -a_srs "+proj=longlat +R=106500 +no_defs" -a_ullr -180 90 180 -90  -co VAR_TARGET="Moon" -co UNIT="Albedo" pheobe_albedo_g.fits pheobe_albedo_g_cart.xml
 
 ```
 -of = output format
