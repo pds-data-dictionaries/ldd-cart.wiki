@@ -1,0 +1,22 @@
+So what does GDAL need for a Cart label to be generated?
+
+1. data must be in a known map projection
+2. in a supported format (which has a map projection section)
+* ISIS2/3+ cube
+* VICAR
+* PDS3
+* ENVI
+* GeoTIFF
+* GeoFITS
+* or other [~100 supported formats](https://gdal.org/drivers/raster/index.html)
+
+example minimal run:
+> gdal_translate -of PDS4 in_geo.tif out_pds4.xml
+
+maintain output as a GeoTIFF:
+> gdal_translate -of PDS4 -co IMAGE_FORMAT=GEOTIFF in_geo.tif out_pds4.xml
+
+Create a label only next to existin file. If an error is reported, then the input file is not PDS4 compliant (meaning it is likely tiled or uses compression).
+> gdal_translate -of PDS4 -co CREATE_LABEL_ONLY=YES my_geo.tif my_pds4_label.xml
+
+more: [https://gdal.org/drivers/raster/pds4.html](https://gdal.org/drivers/raster/pds4.html)
