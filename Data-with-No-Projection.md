@@ -9,7 +9,7 @@ So given a **global** map of Pheobe in degrees, to test a PDS4 label try this:
 -a_srs = input projection, here just lat/lon in degrees using a PROJ string to define that +R=radius in meters (+a +b for ellipse).
 -a_ullr bounds upper left lon/lat, lower right lon/lat
 -co VAR_TARGET (optional, but showing how input GDAL templates can have variables). 
-    Note here the very simple default (build-in) PDS4 template will be used.
+    Note here the very simple default (build-in) PDS4 template will be used (data/pds4_template.xml).
 -co UNIT="Albedo" (optional, sets the UNIT in the array class for the DNs).
 input.whatever.format
 output.xml
