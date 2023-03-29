@@ -7,7 +7,7 @@ So what does GDAL need for a Cart label to be generated?
 * PDS3
 * ENVI
 * GeoTIFF
-* GeoFITS
+* [GeoFITS](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2018EA000388)
 * or other [~100 supported formats](https://gdal.org/drivers/raster/index.html)
 
 example minimal run:
