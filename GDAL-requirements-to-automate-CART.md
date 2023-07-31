@@ -16,7 +16,13 @@ example minimal run:
 maintain output as a GeoTIFF:
 > gdal_translate -of PDS4 -co IMAGE_FORMAT=GEOTIFF in_geo.tif out_pds4.xml
 
-Create a label only next to existin file. If an error is reported, then the input file is not PDS4 compliant (meaning it is likely tiled or uses compression).
+Create a label only next to existing file. If an error is reported, then the input file is not PDS4 compliant (meaning it is likely tiled or uses compression).
 > gdal_translate -of PDS4 -co CREATE_LABEL_ONLY=YES my_geo.tif my_pds4_label.xml
+
+Generally during any of these runs, GDAL will need a PDS XML label template to help fill-out parts it can't gleam from the input image (e.g., LIDVID, target name, optional references, optional processing section, etc.). That could simply be a template for a single file in the group, which can be used to automate the remaining information for each image (map projection, number of pixels, cellsize,...). Note the template can have "variables" using braces {MY_DESC}, which can be replaced at run time from the command line. See "VAR_*" in the link below. (e.g., -co VAR_MY_DESC="CTX elevation model").
+
+GDAL run with a XML template
+> gdal_translate -of PDS4 -co IMAGE_FORMAT=GEOTIFF -co TEMPLATE=my_template.xml in_geo.tif out_pds4.xml
+
 
 more: [https://gdal.org/drivers/raster/pds4.html](https://gdal.org/drivers/raster/pds4.html)
