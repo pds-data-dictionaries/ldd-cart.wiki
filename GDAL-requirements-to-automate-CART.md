@@ -21,7 +21,7 @@ Create a label only next to existing file. If an error is reported, then the inp
 
 Generally during any of these runs, GDAL will need a PDS XML label template to help fill-out parts it can't gleam from the input image (e.g., LIDVID, target name, optional references, optional processing section, etc.). That could simply be a template for a single file in the group, which can be used to automate the remaining information for each image (map projection, number of pixels, cellsize,...). Note the template can have "variables" using braces {MY_DESC}, which can be replaced at run time from the command line. See "VAR_*" in the link below. (e.g., -co VAR_MY_DESC="CTX elevation model").
 
-GDAL run with a XML template
+GDAL run with a XML template:
 > gdal_translate -of PDS4 -co IMAGE_FORMAT=GEOTIFF -co TEMPLATE=my_template.xml in_geo.tif out_pds4.xml
 
 
