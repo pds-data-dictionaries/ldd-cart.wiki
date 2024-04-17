@@ -1,10 +1,10 @@
 There are times when an existing PDS4 pipeline just needs a single section to make their label complete. The CART (cartography) section can be intimidating and confusing to manually create, thus it is recommended that an application like _gdal_translate_ can help to automate its creation from supported formats like PDS3, ISIS, VICAR, GeoTIFF, GeoFITS, ENVI and many others. Of course, that format must also support a defined map projection to propagate into the CART section for the PDS4 label.
 
-Below are two options, including a Python simple script, which will get you that elusive CART section. Note, for the Python script, I added an update to replace the first line with only the <cart:Cartography> tag. As written, the _tree.find_ function will return the CART XML namespace inside <cart:Cartography> which is not needed in the label. This update uses the _replace_first_line_ helper function.
+Below are two options, including a Python simple script, which will get you that elusive CART section. Note, for the Python script,\ I added an update to replace the first line with only the <cart:Cartography> tag. As initially extracted, the _tree.find_ function will return the CART XML namespace inside <cart:Cartography> which is not needed in the label. This update uses the _replace_first_line_ helper function to replace that first line.
 
 ***
 
-**Option 1**. There is an interesting project which runs GDAL commands in your browser (supports raster and vector conversions). This is not running GDAL on someone's server, but it is GDAL running in your browser (truly compiled for your browser). For example, drop a supported format and set the output to PDS4. If the input file has a supported map projection, the CART section will be created within your browser: [https://gdal3.js.org/](https://gdal3.js.org/). After running, download the created XML label, open the file and manually copy out the CART section.
+**Option 1**. There is an interesting project which runs GDAL commands in your browser (supports raster and vector conversions). This is not running GDAL on someone's server, but it is GDAL running in your browser (truly compiled for your browser). For example, drop a supported format and set the output to PDS4. If the input file has a supported map projection, the CART section will be created within your browser: [https://gdal3.js.org/](https://gdal3.js.org/). After running, download the created XML label, open the file, and manually copy out the CART section.
 
 ***
 
@@ -30,9 +30,9 @@ import sys, os
 
 #helper fuction to replace first line with only <cart:Cartography>
 def replace_first_line(string_block, new_line):
-  lines = string_block.splitlines()
-  lines[0] = new_line
-  return "\n".join(lines)
+    lines = string_block.splitlines()
+    lines[0] = new_line
+    return "\n".join(lines)
 
 #grab input file
 infile = sys.argv[1]
@@ -40,17 +40,17 @@ infile = sys.argv[1]
 in_template = 'temp_crat_template.xml'
 
 # Create the output dataset
-gdal.Translate(in_template, infile, 
-       format = 'PDS4',
-       creationOptions = ['CREATE_LABEL_ONLY=YES'])
+gdal.Translate(in_template, infile,
+    format = 'PDS4',
+    creationOptions = ['CREATE_LABEL_ONLY=YES'])
 #Extract cart from GDAL created label
 tree = etree.parse(in_template )
 cart_xml = tree.find('.//cart:Cartography', 
-           namespaces={'cart':'http://pds.nasa.gov/pds4/cart/v1'})
+    namespaces={'cart':'http://pds.nasa.gov/pds4/cart/v1'})
 
-#print cart section to see if it worked.
+#convert cart section to nicely formatted XML string
 cart_str = etree.tostring(cart_xml, pretty_print=True).decode()
-print(cart_str)
+#print(cart_str)
 
 #clean up first line for label
 cart_str = replace_first_line(cart_str,"      <cart:Cartography>")
@@ -59,8 +59,9 @@ cart_str = replace_first_line(cart_str,"      <cart:Cartography>")
 basename = os.path.basename(infile).split('.')[0]
 with open(basename+"_cart.xml", "w") as f:
     f.write(cart_str)
+print("file: "+ basename+"_cart.xml"+ " created with extracted CART section")
 
-# delete temporary label
+# delete temporary full label
 gdal.Unlink(in_template)
 ```
 
@@ -116,4 +117,3 @@ The output is written to a file or you could remove all that code and redirected
         </cart:Spatial_Reference_Information>
       </cart:Cartography>
 ```
-
