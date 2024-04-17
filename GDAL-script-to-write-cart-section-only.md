@@ -1,6 +1,6 @@
 There are times when an existing PDS4 pipeline just needs a single section to make their label complete. The CART (cartography) section can be intimidating and confusing to manually create, thus it is recommended that an application like _gdal_translate_ can help to automate its creation from supported formats like PDS3, ISIS, VICAR, GeoTIFF, GeoFITS, ENVI and many others. Of course, that format must also support a defined map projection to propagate into the CART section for the PDS4 label.
 
-Below are two options, including a Python simple script, which will get you that elusive CART section. Note, for the Python script,\ I added an update to replace the first line with only the <cart:Cartography> tag. As initially extracted, the _tree.find_ function will return the CART XML namespace inside <cart:Cartography> which is not needed in the label. This update uses the _replace_first_line_ helper function to replace that first line.
+Below are two options, including a Python simple script, which will get you that elusive CART section. Note, for the Python script, I added an update to replace the first line with only the <cart:Cartography> tag. As initially extracted, the _tree.find_ function will return the CART XML namespace inside <cart:Cartography> which is not needed in the label. This update uses the _replace_first_line_ helper function to replace that first line.
 
 ***
 
