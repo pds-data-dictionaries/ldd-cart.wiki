@@ -15,7 +15,7 @@ conda activate gdal3
 conda install -c conda-forge gdal
 gdalinfo --version
 ```
-Remember to launch `conda activate gdal3` each time you want to run gdal commands or scripts.
+Remember to launch `conda activate gdal3` each time you want to run gdal commands or scripts when starting a new terminal or session.
 
 example run (data: https://wms.lroc.asu.edu/lroc/view_rdr/NAC_DTM_MAFICMOUND):
 
