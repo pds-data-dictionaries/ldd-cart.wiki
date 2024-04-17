@@ -1,8 +1,10 @@
 There are times when an existing PDS4 pipeline just needs a single section to make their label complete. The CART (cartography) section can be intimidating and confusing to manually create, thus it is recommended that an application like _gdal_translate_ can help to automate its creation from supported formats like PDS3, ISIS, VICAR, GeoTIFF, GeoFITS, ENVI and many others. Of course, that format must also support a defined map projection to propagate into the CART section for the PDS4 label.
 
-Below are two options including a Python simple script that will get you that CART section. For the Python script, I added an update to replace the first line with only the <cart:Cartography> tag. As written, the _tree.find_ function will return the XML namespace not needed in the label. This is corrected using the _replace_first_line_ helper function.
+Below are two options, including a Python simple script, which will get you that elusive CART section. Note, for the Python script, I added an update to replace the first line with only the <cart:Cartography> tag. As written, the _tree.find_ function will return the CART XML namespace inside <cart:Cartography> which is not needed in the label. This update uses the _replace_first_line_ helper function.
 
-**Option 1**. There is an interesting project which runs GDAL commands in your browser (supports raster and vector conversions). This is not running GDAL on someone's server, but it is GDAL running in your browser (truly compiled for your browser). For example, drop a supported format and set the output to PDS4. If the input file has a supported map projection, the CART section will be created within your browser: [https://gdal3.js.org/](https://gdal3.js.org/).
+***
+
+**Option 1**. There is an interesting project which runs GDAL commands in your browser (supports raster and vector conversions). This is not running GDAL on someone's server, but it is GDAL running in your browser (truly compiled for your browser). For example, drop a supported format and set the output to PDS4. If the input file has a supported map projection, the CART section will be created within your browser: [https://gdal3.js.org/](https://gdal3.js.org/). After running, download the created XML label, open the file and manually copy out the CART section.
 
 ***
 
