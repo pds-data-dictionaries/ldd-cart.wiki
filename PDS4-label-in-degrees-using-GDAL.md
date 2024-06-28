@@ -19,7 +19,7 @@ location,WKT
 Titan_ISS_P19658_Mosaic_Global_4km.tif,"MULTIPOLYGON (((-0.00 -90.000,-175.2772 -18.534,-177.4158 -13.90099,-177.5940 -7.84158,-177.59405 -7.752475,-28.7821 74.67326,-0.000 90.00,0.000 90.000,117.3564 82.06930,177.861386 -4.1881,177.861 -4.27722,175.54455 -79.4851,0.000 -90.0,-0.000 -90.00)))"
 ```
 
-Here is the GDAL created PDS4 labels (in degrees). Notice vectors don't have a pixel size. Also some manual edits were applied (e.g., to update the LID). GDAL will warning you about these needed updates, which can be supplied using a [label template](https://gdal.org/drivers/raster/pds4.html#layer-creation-options-vector-table-datasets).:
+Here is the GDAL created PDS4 labels (in degrees). Notice vectors don't have a pixel size but I added the Geographic class to show how that might work for an image. Also some manual edits were applied (e.g., to update the LID). GDAL will warning you about these needed updates, which can be supplied using a [label template](https://gdal.org/drivers/raster/pds4.html#layer-creation-options-vector-table-datasets).:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -80,7 +80,15 @@ Here is the GDAL created PDS4 labels (in degrees). Notice vectors don't have a p
         </cart:Spatial_Domain>
         <cart:Spatial_Reference_Information>
           <cart:Horizontal_Coordinate_System_Definition>
-            <cart:Geographic />
+            <cart:Geographic>
+              <cart:geographic_description>
+                    The original image used to make the tiled WMTS was 4374 (samples) x 2430 (lines)
+                    in size covering 360 x 180 degrees. In kilometers this equates to 4km per pixel or
+                    0.0823 degrees per pixel (calculated by 360 degrees / 4374 pixels).
+              </cart:geographic_description>
+              <cart:latitude_resolution unit="deg">0.0823</cart:latitude_resolution>
+              <cart:longitude_resolution unit="deg">0.0823</cart:longitude_resolution>
+            </cart:Geographic>
             <cart:Geodetic_Model>
               <cart:latitude_type>Planetocentric</cart:latitude_type>
               <cart:spheroid_name>Titan (2015) - Sphere</cart:spheroid_name>
