@@ -12,7 +12,7 @@ location,WKT
 Titan_ISS_P19658_Mosaic_Global_4km.tif,"MULTIPOLYGON (((-0.00 -90.000,-175.2772 -18.534,-177.4158 -13.90099,-177.5940 -7.84158,-177.59405 -7.752475,-28.7821 74.67326,-0.000 90.00,0.000 90.000,117.3564 82.06930,177.861386 -4.1881,177.861 -4.27722,175.54455 -79.4851,0.000 -90.0,-0.000 -90.00)))"
 ```
 
-The resulting PDS4 labels (in degrees). Notice vectors don't have a pixel size and some manual edits were applied.:
+The resulting PDS4 labels (in degrees). Notice vectors don't have a pixel size and some manual edits were applied to update the LID. GDAL will warning you about these types of updates.:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
