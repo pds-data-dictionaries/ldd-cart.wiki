@@ -1,10 +1,17 @@
-GDAL has been written to automatically convert from an image in degrees to the Equirectangular projection in meters. This is more of a best practice than a PDS4 requirement. Both PDS3 and ISIS cubes have never supported map projected images in degrees. We brought this forward into PDS4. When GDAL (ogr) converts GIS vector files, the default will be to allow a geographic (ocentric) in degrees. This is because most vector files are stored in decimal degrees (and thus their vertices use degrees). To show case this, we can convert a shapefile in degrees to PDS4 or create an image footprint in degrees for the image. 
+For PDS4 labels, GDAL has been written to automatically convert from an image in degrees to an Equirectangular projection in meters. This is more of a best practice than a PDS4 requirement. This stems from both PDS3 and ISIS cubes never having supported derived labels in degrees and we brought this forward into PDS4. 
 
-Using this Titan global image, I used the recent GDAL version (3.8+) to make a simple PDS4 labeled GeoCSV.
+Now when GDAL (ogr) converts GIS vector files to a PDS4 GeoCSV, the default will be to allow a geographic (ocentric) in degrees. This is because most vector files are stored in decimal degrees (and their X,Y coordinates use degrees). To show case this below, we can convert a shapefile in degrees to PDS4 or create an image (vector) footprint in degrees for that image. 
 
-`gdal_footprint -of PDS4 -t_srs IAU:60600 -lco SAME_DIRECTORY=YES -convex_hull Titan_ISS_P19658_Mosaic_Global_4km.tif titan_footprint.xml`
+**Task**: Using this Titan global image, I used the recent GDAL version (3.8+) to make a simple PDS4 labeled GeoCSV in degrees.
 
-data: https://astrogeology.usgs.gov/search/map/titan_cassini_iss_global_mosaic_4005m
+`gdal_footprint -of PDS4 -t_srs IAU_2015:60600 -lco SAME_DIRECTORY=YES -convex_hull Titan_ISS_P19658_Mosaic_Global_4km.tif titan_footprint.xml`
+
+where:
+* -of PDS4, sets the output vector format to PDS4
+* -t_srs IAU_2015:60600, sets the "target spatial reference" to Titan in degrees, using IAU recommended radius (refs: [1](http://voparis-vespa-crs.obspm.fr:8080/web/search?search_term_kw=Titan), [2](https://spatialreference.org/ref/iau_2015/60600/)).
+* -lco SAME_DIRECTORY=YES, optional, but simply states the PDS4 label and data will be created in the same directory. Normally a subdirectory will be created 
+* -convex_hull, sets that an outer bounding box will wrap the data in the output polygon
+* **data**: https://astrogeology.usgs.gov/search/map/titan_cassini_iss_global_mosaic_4005m
 
 The resulting GeoCSV has these two columns (precision was truncated):
 ```
@@ -12,7 +19,7 @@ location,WKT
 Titan_ISS_P19658_Mosaic_Global_4km.tif,"MULTIPOLYGON (((-0.00 -90.000,-175.2772 -18.534,-177.4158 -13.90099,-177.5940 -7.84158,-177.59405 -7.752475,-28.7821 74.67326,-0.000 90.00,0.000 90.000,117.3564 82.06930,177.861386 -4.1881,177.861 -4.27722,175.54455 -79.4851,0.000 -90.0,-0.000 -90.00)))"
 ```
 
-The resulting PDS4 labels (in degrees). Notice vectors don't have a pixel size and some manual edits were applied to update the LID. GDAL will warning you about these types of needed updates.:
+Here is the GDAL created PDS4 labels (in degrees). Notice vectors don't have a pixel size. Also some manual edits were applied (e.g., to update the LID). GDAL will warning you about these needed updates, which can be supplied using a [label template](https://gdal.org/drivers/raster/pds4.html#layer-creation-options-vector-table-datasets).:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
