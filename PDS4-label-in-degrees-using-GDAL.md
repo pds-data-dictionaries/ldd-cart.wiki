@@ -67,7 +67,7 @@ Here is the GDAL created PDS4 labels (in degrees). Notice vectors don't have a p
     <Discipline_Area>
       <cart:Cartography>
         <Local_Internal_Reference>
-          <local_identifier_reference>footprint</local_identifier_reference>
+          <local_identifier_reference>titan_footprint</local_identifier_reference>
           <local_reference_type>cartography_parameters_to_image_object</local_reference_type>
         </Local_Internal_Reference>
         <cart:Spatial_Domain>
