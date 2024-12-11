@@ -84,7 +84,7 @@ if __name__ == '__main__':
 
 ***
 
-4. Lastly, here is the PDS4 template for the Magellan-derived FMAP mosaics used for this run. Note the use of the "LID" template variable, listed as ${LID}, which is meant to be replaced during the gdal commandline run using "-co VAR_LID=fl73n051".
+4. Lastly, here is the PDS4 template for the Magellan-derived FMAP mosaics used for this run. Note the use of the "LID" template variable, listed as ${LID}, which is meant to be replaced during the gdal commandline run using "-co VAR_LID=fl73n051". Here, GDAL will overwrite the CART and ARRAY template sections using the input PDS3 file.
 
 mgn_fmap.xml
 ```
