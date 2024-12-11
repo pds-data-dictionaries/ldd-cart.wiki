@@ -42,10 +42,10 @@ import subprocess
 import argparse
 
 ## example to run this script:
-## > python run_pds4_recursive.py /home/user/PDS4/magellan
+## > python run_pds4_recursive.py /PDS4/magellan_fmaps_PDS3_archive
 
-## example GDAL conversion:
-## gdal_translate fl73n051.img fl73n051.xml -of PDS4 --optfile mgn_offset_conf.txt -co VAR_LID=fl73n051
+## example GDAL conversion (which this script runs for you)
+## gdal_translate fl73n051.img fl73n051.xml -of PDS4 --optfile /home/user/PDS4/magellan/mgn_fmap.xml -co VAR_LID=fl73n051
 
 
 def run_gdal_recursively(directory, gdal_opts):
