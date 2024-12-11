@@ -34,7 +34,7 @@ options file: mgn_offset_conf.txt:
 
 ***
 
-3. To run recursively, here is a Python script to do that.
+3. To run recursively over a whole directory tree, here is a Python script to do that.
 
 ```
 import os
