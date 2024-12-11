@@ -15,9 +15,9 @@ This page shows how to:
 --config PDS_LineProjOffset_Shift 1.5
 ```
 
-For our run, we list these and a couple more options in a separate file for the GDAL run. This file can be listed using the "-optfile mgn_offset_conf.txt".
+2. For our run, we list these registration updates and a couple more options in a separate file for the GDAL run. This file can be listed on the GDAL commandline using "-optfile mgn_offset_conf.txt".
 
-2. mgn_offset_conf.txt:
+options file: mgn_offset_conf.txt:
 ```
 #Conversion parameters for the Magellan dataset
 #first, fix a known georeferencing offset issue for all FMAPs
@@ -27,7 +27,7 @@ For our run, we list these and a couple more options in a separate file for the 
 --config PDS_SampleProjOffset_Shift 1.5
 --config PDS_LineProjOffset_Shift 1.5
 
--co template=~/PDS4/magellan/mgn_fmap.xml
+-co template=/home/user/PDS4/magellan/mgn_fmap.xml
 -co CREATE_LABEL_ONLY=YES
 -co ARRAY_TYPE=Array_2D_Map
 ```
@@ -41,7 +41,8 @@ import os
 import subprocess
 import argparse
 
-## python run_pds4_recursive.py /home/thare/PDS4/magellan
+## example to run this script:
+## > python run_pds4_recursive.py /home/user/PDS4/magellan
 
 ## example GDAL conversion:
 ## gdal_translate fl73n051.img fl73n051.xml -of PDS4 --optfile mgn_offset_conf.txt -co VAR_LID=fl73n051
@@ -76,7 +77,7 @@ def main():
 
 #   run_gdal_recursively(args.directory, args.gdal_command)
 
-    opts = "-of PDS4 --optfile /home/thare/PDS4/magellan/mgn_offset_conf.txt"
+    opts = "-of PDS4 --optfile /home/user/PDS4/magellan/mgn_offset_conf.txt"
     cnt = run_gdal_recursively(args.directory, opts)
     print(f"{cnt} run to PDS4")
 
