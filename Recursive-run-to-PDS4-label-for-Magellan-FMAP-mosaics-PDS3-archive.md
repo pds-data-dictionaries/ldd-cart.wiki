@@ -2,11 +2,11 @@ This page shows how to:
 1. Fix incorrect projection offsets from the original PDS3 label
 2. Use a separate options file on the GDAL line to list several conversion options
 3. recursively run GDAL over a directory tree creating a label next to an existing PDS3 image
-4. Use a PDS XML template 
+4. Use a PDS XML template during GDAL PDS4 label creation
 
 ***
 
-1. For the Magellan FMAP mosaics, there is known issue in the PDS3 label which defined the PROJ_SAMPLE and PROJ_LINE offsets incorrectly. This is listed in a PDS3 errata file for the archive. GDAL has an override to help fix this issue. During a PDS4 label creation or conversion, for Magellan FMAPs, these will correct the georegistration:
+1. For the Magellan FMAP mosaics, there is a known issue in the PDS3 label which defined the PROJ_SAMPLE and PROJ_LINE offsets incorrectly. This is listed in a PDS3 errata file for the archive. GDAL has an override to help fix this issue. During a PDS4 label creation or conversion, for Magellan FMAPs, these will correct the georegistration:
 
 ```
 --config PDS_SampleProjOffset_Mult 1.0
@@ -71,11 +71,7 @@ def run_gdal_recursively(directory, gdal_opts):
 def main():
     parser = argparse.ArgumentParser(description='Run GDAL command recursively.')
     parser.add_argument('directory', help='Root directory to search')
-#   parser.add_argument('gdal_command', help='GDAL command to run')
-
     args = parser.parse_args()
-
-#   run_gdal_recursively(args.directory, args.gdal_command)
 
     opts = "-of PDS4 --optfile /home/user/PDS4/magellan/mgn_offset_conf.txt"
     cnt = run_gdal_recursively(args.directory, opts)
@@ -88,7 +84,7 @@ if __name__ == '__main__':
 
 ***
 
-4. Lastly, here is the PDS4 template for the Magellan derived FMAP mosaics used for this run. Note the use of the "LID" variable, listed as ${LID}, in the template which can be replaced during the gdal commandline run using "-co VAR_LID=fl73n051".
+4. Lastly, here is the PDS4 template for the Magellan-derived FMAP mosaics used for this run. Note the use of the "LID" template variable, listed as ${LID}, which is meant to be replaced during the gdal commandline run using "-co VAR_LID=fl73n051".
 
 mgn_fmap.xml
 ```
