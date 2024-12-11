@@ -1,16 +1,12 @@
 This page shows how to:
-1. Use a PDS XML template 
-2. Fix incorrect projection offsets from the original PDS3 label
+1. Fix incorrect projection offsets from the original PDS3 label
+2. Use a separate options file on the GDAL line to list several conversion options
 3. recursively run GDAL over a directory tree creating a label next to an existing PDS3 image
+4. Use a PDS XML template 
 
 ***
 
-Below see the PDS4 template named mgn_fmap.xml
-
-
-***
-
-For the Magellan FMAP mosaics, there is known issue in the PDS3 label which defined the PROJ_SAMPLE and PROJ_LINE offsets incorrectly. This is listed in a PDS3 errata file for the archive. GDAL has an override to help fix this issue. During a PDS4 label creation or conversion, for Magellan FMAPs, these will correct the georegistration:
+1. For the Magellan FMAP mosaics, there is known issue in the PDS3 label which defined the PROJ_SAMPLE and PROJ_LINE offsets incorrectly. This is listed in a PDS3 errata file for the archive. GDAL has an override to help fix this issue. During a PDS4 label creation or conversion, for Magellan FMAPs, these will correct the georegistration:
 
 ```
 --config PDS_SampleProjOffset_Mult 1.0
@@ -19,12 +15,12 @@ For the Magellan FMAP mosaics, there is known issue in the PDS3 label which defi
 --config PDS_LineProjOffset_Shift 1.5
 ```
 
-For out run, we list these and couple more options in a separate file for the GDAL run. This file can be listed using the "-optfile mgn_offset_conf.txt".
+For our run, we list these and a couple more options in a separate file for the GDAL run. This file can be listed using the "-optfile mgn_offset_conf.txt".
 
-mgn_offset_conf.txt:
+2. mgn_offset_conf.txt:
 ```
 #Conversion parameters for the Magellan dataset
-#first, fix known georeferencing offset issue for all FMAPs
+#first, fix a known georeferencing offset issue for all FMAPs
 
 --config PDS_SampleProjOffset_Mult 1.0
 --config PDS_LineProjOffset_Mult -1.0
@@ -38,7 +34,7 @@ mgn_offset_conf.txt:
 
 ***
 
-To run recursively, here is a Python script to do that.
+3. To run recursively, here is a Python script to do that.
 
 ```
 import os
@@ -91,7 +87,7 @@ if __name__ == '__main__':
 
 ***
 
-Lastly, here is the PDS4 template for the Magellan derived FMAP mosaics used for this run. Note the use of the "LID" variable, listed as ${LID}, in the template which can be replaced during the gdal commandline run.
+4. Lastly, here is the PDS4 template for the Magellan derived FMAP mosaics used for this run. Note the use of the "LID" variable, listed as ${LID}, in the template which can be replaced during the gdal commandline run.
 
 mgn_fmap.xml
 ```
