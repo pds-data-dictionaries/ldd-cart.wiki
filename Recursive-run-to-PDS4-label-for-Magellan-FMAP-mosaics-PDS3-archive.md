@@ -105,7 +105,7 @@ mgn_fmap.xml
     <Identification_Area>
 	    <logical_identifier>urn:nasa:pds:magellan_fmap_mosaics:data:${LID}</logical_identifier>
         <version_id>1.0</version_id>
-        <title>Magellan Full-resolution Mosaic Image Data Records (FMAPs)</title>
+        <title>Magellan Full-resolution Mosaic Image Data Record (FMAP): ${LID}</title>
         <information_model_version>1.21.0.0</information_model_version>
         <product_class>Product_Observational</product_class>
         <Citation_Information>
