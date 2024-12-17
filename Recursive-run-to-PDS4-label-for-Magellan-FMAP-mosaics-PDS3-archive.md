@@ -6,7 +6,7 @@ This page shows how to:
 
 ***
 
-1. For the Magellan FMAP mosaics, there is a known issue in the PDS3 label which defined the PROJ_SAMPLE and PROJ_LINE offsets incorrectly. This is listed in a PDS3 errata file for the archive. GDAL has an override to help fix this issue. During a PDS4 label creation or conversion, for Magellan FMAPs, these will correct the georegistration:
+1. For the Magellan FMAP mosaics (mg_1103 - mg_1416), there is a known issue in the PDS3 label which defined the PROJ_SAMPLE and PROJ_LINE offsets incorrectly. This is listed in a PDS3 errata file for the archive. GDAL has an override to help fix this issue. During a PDS4 label creation or conversion, for Magellan FMAPs, these will correct the georegistration:
 
 ```
 --config PDS_SampleProjOffset_Mult 1.0
