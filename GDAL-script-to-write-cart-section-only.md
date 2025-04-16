@@ -8,7 +8,7 @@ Below are two options, including a Python simple script, which will get you that
 
 ***
 
-**Option 2**. For pipelines, perhaps this is a more robust method. To run GDAL scripts, I currently recommend an Anacona/Miniconda environment. Once Anaconda is installed, launch a terminal or command prompt, and setup GDAL using these commands:
+**Option 2**. For pipelines, perhaps this is a more robust method. To run GDAL scripts, I currently recommend a miniforge environment. Once miniforge is installed, launch a terminal or command prompt, and setup GDAL using these commands:
 ```
 conda create --name gdal3
 conda activate gdal3
