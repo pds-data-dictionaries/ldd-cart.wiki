@@ -37,7 +37,7 @@ def replace_first_line(string_block, new_line):
 #grab input file
 infile = sys.argv[1]
 # temp file, will be deleted below 
-in_template = 'temp_crat_template.xml'
+in_template = 'temp_cart_template.xml'
 
 # Create the output dataset
 gdal.Translate(in_template, infile,
