@@ -8,8 +8,10 @@ It may also be confusing to see the PDS3 -> PDS4 mapping:
 
 `MAP_SCALE -> pixel_resolution_x and pixel_resolution_y`(recommended as m/pixel)
 
+and
 
 `MAP_RESOLUTION -> pixel_scale_x and pixel_scale_y`(recommended as pixel/deg)
+
 The use of a "resolution" attribute has been widely adopted by most modern map projection standards and formats. 
 
 ```
