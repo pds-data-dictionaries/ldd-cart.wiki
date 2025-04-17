@@ -53,12 +53,12 @@ The use of a "resolution" (m/pixel) attribute has been widely adopted by modern 
                         <cart:Geodetic_Model>
                             <cart:latitude_type>Planetocentric</cart:latitude_type>
                             <!--  $label.IMAGE_MAP_PROJECTION.PROJECTION_LATITUDE_TYPE  -->
-                            <cart:a_axis_radius unit="km">2439.4</cart:a_axis_radius>
-                            <!--  $label.IMAGE_MAP_PROJECTION.A_AXIS_RADIUS -->
-                            <cart:b_axis_radius unit="km">2439.4</cart:b_axis_radius>
-                            <!--  $label.IMAGE_MAP_PROJECTION.B_AXIS_RADIUS -->
-                            <cart:c_axis_radius unit="km">2439.4</cart:c_axis_radius>
-                            <!--  $label.IMAGE_MAP_PROJECTION.C_AXIS_RADIUS -->
+                            <cart:a_axis_radius unit="m">2439400</cart:a_axis_radius>
+                            <!--  $label.IMAGE_MAP_PROJECTION.A_AXIS_RADIUS * 1000 -->
+                            <cart:b_axis_radius unit="m">2439400</cart:b_axis_radius>
+                            <!--  $label.IMAGE_MAP_PROJECTION.B_AXIS_RADIUS * 1000 -->
+                            <cart:c_axis_radius unit="m">2439400</cart:c_axis_radius>
+                            <!--  $label.IMAGE_MAP_PROJECTION.C_AXIS_RADIUS * 1000 -->
                             <cart:longitude_direction>Positive East</cart:longitude_direction>
                             <!--  $label.IMAGE_MAP_PROJECTION.POSITIVE_LONGITUDE_DIRECTION  -->
                         </cart:Geodetic_Model>
