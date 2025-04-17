@@ -12,7 +12,7 @@ and
 
 `MAP_RESOLUTION -> pixel_scale_x and pixel_scale_y`(recommended as pixel/deg)
 
-The use of a "resolution" attribute has been widely adopted by most modern map projection standards and formats. 
+The use of a "resolution" (m/pixel) attribute has been widely adopted by most modern map projection standards and formats and this was also adopted for PDS4.
 
 ```
                 <cart:Spatial_Reference_Information>
