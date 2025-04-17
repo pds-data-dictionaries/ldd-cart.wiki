@@ -5,8 +5,10 @@ Really, the only trick to map Simple Cylindrical to Equirectangular is to set th
 For new PDS4 information model, you will find the ability to use rectangular pixels (thus the availability of both pixel_resolution_x and pixel_resolution_y). PDS3 allowed only squared pixels, so set those two values to the same input PDS3 MAP_SCALE attribute. While optional, I recommend using meters for pixel_resolution_x and pixel_resolution_y to be consistent with most map projection standards. 
 
 It may also be confusing to see the PDS3 -> PDS4 mapping:
+
 `MAP_SCALE -> pixel_resolution_x and pixel_resolution_y`(recommended as m/pixel)
-and
+
+
 `MAP_RESOLUTION -> pixel_scale_x and pixel_scale_y`(recommended as pixel/deg)
 The use of a "resolution" attribute has been widely adopted by most modern map projection standards and formats. 
 
