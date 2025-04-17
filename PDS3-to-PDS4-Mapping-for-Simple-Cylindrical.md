@@ -12,7 +12,7 @@ and
 
 `MAP_RESOLUTION -> pixel_scale_x and pixel_scale_y`(recommended as pixel/deg)
 
-The use of a "resolution" (m/pixel) attribute has been widely adopted by most modern map projection standards and formats and this was also adopted for PDS4.
+The use of a "resolution" (m/pixel) attribute has been widely adopted by modern map projection standards and formats, so this was also adopted for PDS4. While PDS4 still maintains the PDS3 idea of "scale" (pixel/deg), it is not widely used in other standards since a map projection defines a Cartesian plane in projected meters. For presentation of hard-copy maps, a map scale is traditionally expressed as a 'representative fraction' (the ratio of a hard-copy map to the actual subject surface (e.g. 1:250,000, where one unit of measure on the map equals 250,000 of the same unit on the body surface)). This usage is relevant when map/data are presented on hard-copy media (paper, computer screen, etc). When defining pixel scale for PDS4, within a stored image/array, we are expressing a ratio between the image array and the actual surface (thus, pixel/degree or pixel/distance units).
 
 ```
                 <cart:Spatial_Reference_Information>
