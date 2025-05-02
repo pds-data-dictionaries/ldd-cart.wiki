@@ -1,18 +1,11 @@
 ### This is a quick introduction for PDS4 conversion using GDAL
 
-First, to get a quick GDAL environment on any OS install miniconda (64bit if available)
-https://docs.conda.io/en/latest/miniconda.html 
+First, to get a quick GDAL environment on any OS install [miniforge](https://github.com/conda-forge/miniforge?tab=readme-ov-file#requirements-and-installers) (64bit if available)
 
-Windows: I install for "everyone" and under advanced install options, I like to uncheck the  environment options. So it doesn't change anything. Not bad, but it might play oddly with other applications (like ArcMap). Uninstall will fix it also.
-
-Windows: from the start button, type in "anaconda" and open the command prompt.
+Windows: from the start button, type in "miniforge" and open the command prompt. Also, Windows users can install [OSGeo4W](https://mapscaping.com/installing-gdal-for-beginners/) as an environment.
 
 * Now install GDAL, on the command-line:
 > conda install -c conda-forge gdal
-
-currently to get gdal 3.1 (needed for vector support), you may need run:
-
-> conda install -c conda-forge gdal=3.1
 
 --type "y", wait a while to install
 
@@ -21,20 +14,20 @@ currently to get gdal 3.1 (needed for vector support), you may need run:
 Once GDAL is installed, you should be ready for testing, but let's also get a minimum PDS4 XML template (with some inline variables) that comes with GDAL. You can manually edit this minimum example ([pds4_template.xml](https://github.com/OSGeo/gdal/blob/master/frmts/pds/data/pds4_template.xml)) or use your own PDS4 Template as created by other tools like [Generate](https://pds.jpl.nasa.gov/tools/about/generate/), [OLAF](https://olaf.psi.edu/), [PLAID](https://github.com/nasa-pds/PLAID), etc. Note: templates can be used from http/https addresses too.
 
 to download in your window type:
-> curl https://raw.githubusercontent.com/OSGeo/gdal/master/data/pds4_template.xml --output pds4_template.xml
+> curl https://raw.githubusercontent.com/OSGeo/gdal/refs/heads/master/frmts/pds/data/pds4_template.xml --output pds4_template.xml
 
 to download an example image to convert, let's try the 4pdd LOLA DEM (the IMG is the raw pixel file and the LBL is the PDS3 ASCII label).
 > curl https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/cylindrical/img/ldem_4.img --output ldem_4.img
 
 > curl https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/cylindrical/img/ldem_4.lbl --output ldem_4.lbl
 
-So - finally, an example run might look like:
+So, finally, an example run might look like:
 > gdal_translate -of PDS4 -co IMAGE_FORMAT=GEOTIFF -co TEMPLATE=pds4_template.xml ldem_4.lbl ldem_4_PDS4_geo.xml
 
 where:
 * -of = output format
 * -co = conversion option
-and without variables specified in template, you will get several warnings. To show one variable you can add:
+and without variables specified in template, you will get several warnings. To show one variable, you can add:
 
 > gdal_translate -of PDS4 -co IMAGE_FORMAT=GEOTIFF -co TEMPLATE=pds4_template.xml -co VAR_Target=Moon ldem_4.lbl ldem_4_PDS4_geo.xml
 
@@ -48,6 +41,10 @@ To test the Tiff and the PDS4 label you can run (note gdal writes only a *.tif (
 ***
 to run a *.img raw image, instead of Tiff, just default:
 > gdal_translate -of PDS4 ldem_4.lbl ldem_4_PDS4_raw.xml
+
+***
+to create a label next to the existing *.img, run:
+> gdal_translate -of PDS4 -co CREATE_LABEL_ONLY=YES ldem_4.lbl ldem_4.xml
 
 ---------------
 
