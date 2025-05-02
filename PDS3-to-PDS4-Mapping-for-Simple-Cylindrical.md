@@ -21,13 +21,13 @@ The use of a "resolution" (m/pixel) attribute has been widely adopted by modern 
                             <cart:Map_Projection>
                                 <cart:map_projection_name>Equirectangular</cart:map_projection_name>
                                 <cart:Equirectangular>
+                                    <cart:latitude_of_projection_origin unit="deg">0</cart:latitude_of_projection_origin>
+                                    <!--  This attribute generally does not exist in planetary labels like PDS3 or ISIS, VICAR 
+                                          default this parameter to 0 to be explicit -->
                                     <cart:standard_parallel_1 unit="deg">0</cart:standard_parallel_1>
                                     <!--  $label.IMAGE_MAP_PROJECTION.CENTER_LATITUDE  -->
                                     <cart:longitude_of_central_meridian unit="deg">180</cart:longitude_of_central_meridian>
                                     <!--  $label.IMAGE_MAP_PROJECTION.CENTER_LONGITUDE  -->
-                                    <cart:latitude_of_projection_origin unit="deg">0</cart:latitude_of_projection_origin>
-                                    <!--  This attribute generally does not exist in planetary labels like PDS3 or ISIS, VICAR 
-                                          default this parameter to 0 to be explicit -->
                                 </cart:Equirectangular>
                             </cart:Map_Projection>
                             <cart:Planar_Coordinate_Information>
