@@ -1,6 +1,6 @@
 ### This is a quick introduction for PDS4 conversion using GDAL
 
-First, to get a quick GDAL environment on any OS install [miniforge](https://github.com/conda-forge/miniforge?tab=readme-ov-file#requirements-and-installers) (64bit if available)
+First, to get a quick GDAL environment on any OS install [miniforge](https://github.com/conda-forge/miniforge?tab=readme-ov-file#requirements-and-installers) (64bit if available). If installation is show-stopper, here is a [GDAL web-only](https://github.com/pds-data-dictionaries/ldd-cart/wiki/Convert-to-PDS4-on-the-Web) method which might work in a pinch.
 
 Windows: from the start button, type in "miniforge" and open the command prompt. Also, Windows users can install [OSGeo4W](https://mapscaping.com/installing-gdal-for-beginners/) as an environment.
 
