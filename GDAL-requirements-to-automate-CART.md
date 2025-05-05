@@ -1,4 +1,4 @@
-So what does GDAL need for a Cart label to be generated?
+So what does GDAL need for a Cart label to be generated? First how to install GDAL [see](https://github.com/pds-data-dictionaries/ldd-cart/wiki/Raster-Introduction-for-PDS4-Conversion-Using-GDAL).
 
 1. data must be in a known and typical cartographic map projection
 2. Input must be in a GDAL-supported format (which again has a map projection section)
