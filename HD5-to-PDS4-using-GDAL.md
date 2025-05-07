@@ -2,7 +2,7 @@ Convert HDF5 formatted files to PDS4 can be quite a challenge. They can have tab
 
 Fortunately, there are many HF5 tools out there to help including [HDFView](https://wiki.earthdata.nasa.gov/display/DAS/HDFView+HDF-EOS+Plug-in) and [HEG](https://wiki.earthdata.nasa.gov/display/DAS/HEG%3A++HDF-EOS+to+GeoTIFF+Conversion+Tool) as well as Python packages like [h5py](https://docs.h5py.org/en/stable/index.html).
 
-GDAL also has basic support to read HDF5. That means for some HDF5 files, there could be support from GDAL to convert to an acceptable PDS4 format including to potentially help map the map projection (or PDS4 CART section). 
+GDAL also has basic support to read HDF5. That means for some HDF5 files, there could be support from GDAL to convert to an acceptable PDS4 format including to potentially help translate the map projection into the PDS4 CART section. 
 
 This very simple Python script to loop over the HDF5 datasets (individual image arrays) and append them to a "raw" formatted (*.img) file with PDS4 label. Note that GDAL will export a very minimal PDS4 label as it expects a well formed PDS4 template during conversion (or updates post-conversions). The appended arrays (and if available the map projection), should be correctly propagated in to the PDS4 label and *.img file.
 
