@@ -11,6 +11,7 @@ to run (install gdal [tips](https://github.com/pds-data-dictionaries/ldd-cart/wi
 
 ```from osgeo import gdal
 import sys
+from osgeo import gdal
 
 # Open the HDF5 file
 hdf5_file = sys.argv[1]
