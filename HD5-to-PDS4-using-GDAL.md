@@ -9,7 +9,7 @@ This very simple Python script to loop over the HDF5 datasets (individual image 
 to run (install gdal [tips](https://github.com/pds-data-dictionaries/ldd-cart/wiki/Raster-Introduction-for-PDS4-Conversion-Using-GDAL)):
 `python h5_GDAL_loop2PDS4.py input.h5 out_pds4.xml`
 
-`from osgeo import gdal
+```from osgeo import gdal
 import sys
 
 # Open the HDF5 file
@@ -43,4 +43,4 @@ for i, (subdataset_name, subdataset_desc) in enumerate(subdatasets):
 dataset = None  # Close main dataset
 
 print('{output_PDS4} : ' + str(i) + ' layers/subdatasets exported successfully.')
-`
+```
