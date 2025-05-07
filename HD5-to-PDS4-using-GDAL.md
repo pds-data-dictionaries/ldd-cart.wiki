@@ -8,8 +8,9 @@ This very simple Python script to loop over the HDF5 datasets (individual image 
 
 to run (install gdal [tips](https://github.com/pds-data-dictionaries/ldd-cart/wiki/Raster-Introduction-for-PDS4-Conversion-Using-GDAL)):
 
-`python h5_GDAL_loop2PDS4.py input.h5 out_pds4.xml`
+`>python h5_GDAL_loop2PDS4.py input.h5 out_pds4.xml`
 
+script: h5_GDAL_loop2PDS4.py
 ```from osgeo import gdal
 import sys
 from osgeo import gdal
