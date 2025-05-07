@@ -43,5 +43,5 @@ for i, (subdataset_name, subdataset_desc) in enumerate(subdatasets):
 
 dataset = None  # Close main dataset
 
-print('{output_PDS4} : ' + str(i+1) + ' layers/subdatasets exported successfully.')
+print('{output_PDS4} : ' + str(i+1) + ' HDF5 subdatasets exported successfully.')
 ```
