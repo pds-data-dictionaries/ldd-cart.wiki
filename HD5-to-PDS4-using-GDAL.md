@@ -6,7 +6,7 @@ GDAL also has basic support to read HDF5. That means for some HDF5 files, there 
 
 Here is a very simple Python script to loop over the HDF5 datasets (individual image arrays) and append them to a "raw" formatted (*.img) file with a PDS4 label. GDAL will not automatically convert a multiple-array (subdatasets) for you. Note that GDAL will export a very minimal PDS4 label as it expects a well formed PDS4 input template during conversion (or updates post-conversion). The appended arrays (and if available the map projection), should be correctly propagated into the PDS4 label and *.img file.
 
-to run (install gdal [tips](https://github.com/pds-data-dictionaries/ldd-cart/wiki/Raster-Introduction-for-PDS4-Conversion-Using-GDAL)):
+to run _(gdal installation [tips](https://github.com/pds-data-dictionaries/ldd-cart/wiki/Raster-Introduction-for-PDS4-Conversion-Using-GDAL))_:
 
 `>python h5_GDAL_loop2PDS4.py input.h5 out_pds4.xml`
 
