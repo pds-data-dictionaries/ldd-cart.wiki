@@ -4,7 +4,7 @@ Fortunately, there are many HF5 tools out there to help including [HDFView](http
 
 GDAL also has basic support to read HDF5. That means for some HDF5 files, there could be support from GDAL to convert to an acceptable PDS4 format including to potentially help translate the map projection into the PDS4 CART section. 
 
-This very simple Python script to loop over the HDF5 datasets (individual image arrays) and append them to a "raw" formatted (*.img) file with PDS4 label. Note that GDAL will export a very minimal PDS4 label as it expects a well formed PDS4 input template during conversion (or updates post-conversion). The appended arrays (and if available the map projection), should be correctly propagated into the PDS4 label and *.img file.
+Here is a very simple Python script to loop over the HDF5 datasets (individual image arrays) and append them to a "raw" formatted (*.img) file with a PDS4 label. GDAL will not automatically convert a multiple-array (subdatasets) for you. Note that GDAL will export a very minimal PDS4 label as it expects a well formed PDS4 input template during conversion (or updates post-conversion). The appended arrays (and if available the map projection), should be correctly propagated into the PDS4 label and *.img file.
 
 to run (install gdal [tips](https://github.com/pds-data-dictionaries/ldd-cart/wiki/Raster-Introduction-for-PDS4-Conversion-Using-GDAL)):
 
