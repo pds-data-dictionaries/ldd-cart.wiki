@@ -25,4 +25,7 @@ GDAL run with a XML template:
 > gdal_translate -of PDS4 -co IMAGE_FORMAT=GEOTIFF -co TEMPLATE=my_template.xml in_geo.tif out_pds4.xml
 
 
-more: [https://gdal.org/drivers/raster/pds4.html](https://gdal.org/drivers/raster/pds4.html)
+more: 
+* [https://gdal.org/drivers/raster/pds4.html](https://gdal.org/drivers/raster/pds4.html)
+* This visual example might help for a couple simple cases for Ceres and Vesta where the images are 1 deg/pixel (360 x 180 in image size):
+https://github.com/pds-data-dictionaries/ldd-cart/wiki/Visual-Example-for-CART
