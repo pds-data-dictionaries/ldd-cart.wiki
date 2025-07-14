@@ -1,6 +1,6 @@
 Unlike <cart:Spatial_Domain>, which is generally required for map projected datasets, <cart:Secondary_Spatial_Domain> will always be optional. The Secondary_Spatial_Domain class was added to assist when a data provider would like to support the bounding degrees in two different systems (e.g. Positive East Longitudes and Positive West Longitudes or Planetocentric and Planetographic). Generally Positive East Longitudes are better supported in modern mapping applications, whereas Positive West Longitudes are needed to support bodies which have historically been defined as such. One such body is Europa. The IAU allows both systems but highly recommends using the system historically used in past publications. As a modern example, the Europa Clipper mission, for their PDS archives, has agreed to support both Positive East and Positive West Longitudes within their labels.
 
-Here is an example PDS4 label showing both the Spatial_Domain and Secondary_Spatial_Domain classes.
+Here is an example PDS4 label showing both the Spatial_Domain and Secondary_Spatial_Domain classes. Note how the Spatial_Domain relies on the Geodetic_Model class to define the longitude and latitude systems. The Geodetic_Model is to be used by any map projection software. 
 
 ```
       <cart:Cartography>
@@ -43,23 +43,23 @@ Here is an example PDS4 label showing both the Spatial_Domain and Secondary_Spat
               <cart:Planar_Coordinate_Information>
                 <cart:planar_coordinate_encoding_method>Coordinate Pair</cart:planar_coordinate_encoding_method>
                 <cart:Coordinate_Representation>
-                  <cart:pixel_resolution_x unit="m/pixel">499.974566579420014</cart:pixel_resolution_x>
-                  <cart:pixel_resolution_y unit="m/pixel">499.974566579420014</cart:pixel_resolution_y>
-                  <cart:pixel_scale_x unit="pixel/deg">54.5299999999996814</cart:pixel_scale_x>
-                  <cart:pixel_scale_y unit="pixel/deg">54.5299999999996814</cart:pixel_scale_y>
+                  <cart:pixel_resolution_x unit="m/pixel">500.0</cart:pixel_resolution_x>
+                  <cart:pixel_resolution_y unit="m/pixel">500.0</cart:pixel_resolution_y>
+                  <cart:pixel_scale_x unit="pixel/deg">54.53</cart:pixel_scale_x>
+                  <cart:pixel_scale_y unit="pixel/deg">54.53</cart:pixel_scale_y>
                 </cart:Coordinate_Representation>
               </cart:Planar_Coordinate_Information>
               <cart:Geo_Transformation>
-                <cart:upperleft_corner_x unit="m">-4907750.34554359969</cart:upperleft_corner_x>
-                <cart:upperleft_corner_y unit="m">2453875.17277179984</cart:upperleft_corner_y>
+                <cart:upperleft_corner_x unit="m">-4907750.3455</cart:upperleft_corner_x>
+                <cart:upperleft_corner_y unit="m">2453875.1728</cart:upperleft_corner_y>
               </cart:Geo_Transformation>
             </cart:Planar>
             <cart:Geodetic_Model>
               <cart:latitude_type>Planetocentric</cart:latitude_type>
               <cart:spheroid_name>Europa</cart:spheroid_name>
-              <cart:a_axis_radius unit="m">1562089.96579999989</cart:a_axis_radius>
-              <cart:b_axis_radius unit="m">1562089.96579999989</cart:b_axis_radius>
-              <cart:c_axis_radius unit="m">1562089.96579999989</cart:c_axis_radius>
+              <cart:a_axis_radius unit="m">1562090.0</cart:a_axis_radius>
+              <cart:b_axis_radius unit="m">1562090.0</cart:b_axis_radius>
+              <cart:c_axis_radius unit="m">1562090.0</cart:c_axis_radius>
               <cart:longitude_direction>Positive East</cart:longitude_direction>
             </cart:Geodetic_Model>
           </cart:Horizontal_Coordinate_System_Definition>
