@@ -57,9 +57,9 @@ Here is an example PDS4 label showing both the Spatial_Domain and Secondary_Spat
             <cart:Geodetic_Model>
               <cart:latitude_type>Planetocentric</cart:latitude_type>
               <cart:spheroid_name>Europa</cart:spheroid_name>
-              <cart:a_axis_radius unit="m">1562090.0</cart:a_axis_radius>
-              <cart:b_axis_radius unit="m">1562090.0</cart:b_axis_radius>
-              <cart:c_axis_radius unit="m">1562090.0</cart:c_axis_radius>
+              <cart:a_axis_radius unit="m">1562600.0</cart:a_axis_radius>
+              <cart:b_axis_radius unit="m">1562600.0</cart:b_axis_radius>
+              <cart:c_axis_radius unit="m">1562600.0</cart:c_axis_radius>
               <cart:longitude_direction>Positive East</cart:longitude_direction>
             </cart:Geodetic_Model>
           </cart:Horizontal_Coordinate_System_Definition>
