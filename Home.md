@@ -1,7 +1,7 @@
 Welcome to the ldd-cart wiki. On the right-side, there are many pages to help describe how the cartography (or CART) section within a PDS4 label can be created. The CART section of the PDS4 label houses the defined map projection and parameters of that map projection. While CART can be manually created, ideally this is automated by tools like GDAL. To do this the input data must be map projected and using a capable format which defines that map projection. 
 
 Where to start:
-1. A brief introduction to the cartography discipline section [docs](https://pds-data-dictionaries.github.io/ldd-cart/).
+1. A brief introduction to the PDS4 label cartography discipline section [docs](https://pds-data-dictionaries.github.io/ldd-cart/).
 2. GDAL requirements to automate CART ([link](https://github.com/pds-data-dictionaries/ldd-cart/wiki/GDAL-requirements-to-automate-CART))
 3. A Raster Introduction for PDS4 Conversion Using GDAL ([link](https://github.com/pds-data-dictionaries/ldd-cart/wiki/A-Raster-Introduction-for-PDS4-Conversion-Using-GDAL))
 4. GDAL help pages for PDS4 creation ([link](https://gdal.org/en/stable/drivers/raster/pds4.html)) 
