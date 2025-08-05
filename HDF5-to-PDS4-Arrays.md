@@ -131,7 +131,7 @@ def print_datasets(file_name):
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
-        print("Usage: python script.py <HDF5 file>")
+        print("Usage: python this_script.py <HDF5 file>")
     else:
         filename = sys.argv[1]
         print_datasets(filename)
