@@ -2,6 +2,8 @@ Shown as a very simple example to help potentially automate parsing a HDF5 file 
 
 Data tested was an existing HDF5 from [Lucy Thermal Emission Spectrometer](https://pds-smallbodies.astro.umd.edu/data_sb/missions/lucy/index.shtml) (L'TES), specifically file: tes_0752128689_02105_eng_03.hdf
 
+Depending on the input, this example script will need updates.
+
 ```
 # Generated with help from Copilot, 2025
 # Very rough example parsing an HDF5 for PDS4 arrays
