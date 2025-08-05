@@ -1,4 +1,4 @@
-I apologize to the original author as there is no authorship in the original script. I am not having luck finding the original code online and forgot where I located it. Once PDS4 labels are created, this script can recursively scrape the XML labels to create a simple CSV collection listing.
+Credits: I apologize to the original author as there is no authorship in the original script. I am not having luck finding the original code online and forgot where I located it. Once PDS4 labels are created, this script can recursively scrape the XML labels to create a simple CSV collection listing.
 
 original name: create_context.py
 ```
