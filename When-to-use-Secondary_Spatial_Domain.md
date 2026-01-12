@@ -2,6 +2,8 @@ Unlike <cart:Spatial_Domain>, which is generally required for map projected data
 
 Here is an example PDS4 label showing both the Spatial_Domain and Secondary_Spatial_Domain classes. Note how the Spatial_Domain relies on the Geodetic_Model class to define the longitude and latitude systems. The Geodetic_Model is to be used by any map projection software. For more information about CART [see](https://pds-data-dictionaries.github.io/ldd-cart/user/user-guide.html). For more tips on using CART see more pages on this [wiki](https://github.com/pds-data-dictionaries/ldd-cart/wiki).
 
+Note for PDS3 standards, this topic is addressed [here](https://pds.nasa.gov/datastandards/pds3/standards/sr/Chapter02.pdf). While not officially ported as an official PDS4 stance, it would be good to follow as close as possible.
+
 ```
 ...
    <cart:Cartography>
