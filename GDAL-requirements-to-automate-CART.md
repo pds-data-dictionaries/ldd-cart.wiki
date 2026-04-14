@@ -28,4 +28,4 @@ GDAL run with a XML template:
 more: 
 * [https://gdal.org/drivers/raster/pds4.html](https://gdal.org/drivers/raster/pds4.html)
 * This visual example might help for a couple simple cases for Ceres and Vesta where the images are 1 deg/pixel (360 x 180 in image size):
-https://github.com/pds-data-dictionaries/ldd-cart/wiki/Visual-Example-for-CART
+https://github.com/pds-data-dictionaries/ldd-cart/wiki/A-Visual-Example-for-CART
