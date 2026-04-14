@@ -18,9 +18,9 @@ Notebooks (posted as gists):
 
 ### Installation environment for Notebooks (all OSes)
 
-(1) install GDAL environment on any OS install [miniforge](https://github.com/conda-forge/miniforge?tab=readme-ov-file#requirements-and-installers) (64bit if available)
+(1) install GDAL environment on any OS install using [miniforge](https://github.com/conda-forge/miniforge?tab=readme-ov-file#requirements-and-installers) (64bit if available)
 
-(2) Start a conda terminal and install GDAL:
+(2) Start a mini-conda/conda terminal and install GDAL:
 
 _creates a stand alone environment_
 > conda create -n gdal3
@@ -29,7 +29,7 @@ _activates the environment_
 > conda activate gdal3
 
 _for this workshop use this line:_
-> conda install -c conda-forge gdal=3 jupyter basemap matplotlib xerces-c rasterio tuiview
+> conda install gdal=3 jupyter basemap matplotlib xerces-c rasterio tuiview
 
 _note: you can add "qgis" to the line above to install the Desktop QGIS GIS application_
 
