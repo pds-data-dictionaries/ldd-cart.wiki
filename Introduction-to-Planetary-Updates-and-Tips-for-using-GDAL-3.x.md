@@ -18,7 +18,7 @@ Notebooks (posted as gists):
 
 ### Installation environment for Notebooks (all OSes)
 
-(1) install Anaconda (or mini-conda): https://www.anaconda.com/products/individual
+(1) install GDAL environment on any OS install [miniforge](https://github.com/conda-forge/miniforge?tab=readme-ov-file#requirements-and-installers) (64bit if available)
 
 (2) Start a conda terminal and install GDAL:
 
