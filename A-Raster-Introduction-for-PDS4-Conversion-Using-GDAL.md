@@ -53,7 +53,7 @@ isis3 helper script (gathers label info for gdal conversion) but should also wor
 * https://github.com/thareUSGS/GDAL_scripts/tree/master/PDS4gdal
 * http://www.gdal.org/frmt_pds4.html
 * This visual example might help for a couple simple cases for Ceres and Vesta where the images are 1 deg/pixel (360 x 180 in image size):
-https://github.com/pds-data-dictionaries/ldd-cart/wiki/Visual-Example-for-CART
+https://github.com/pds-data-dictionaries/ldd-cart/wiki/A-Visual-Example-for-CART
 
 --------------
 
